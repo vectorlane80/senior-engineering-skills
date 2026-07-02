@@ -1,0 +1,43 @@
+{
+  "model": "claude-sonnet-5 (subagent simulation)",
+  "votes_per_query": 3,
+  "description_changes": {
+    "scientific-debugging": "added: 'Also use when a previous fix turns out not to have worked — the user or customer says the problem is still happening after a change shipped'",
+    "writing-lean-code": "added: 'implementing any feature or endpoint, fixing a bug... If the task will produce a diff, this skill applies.'",
+    "reasoning-traps": "moved postmortem/root-cause/incident write-ups and claim-evaluation to the front of the description"
+  },
+  "results": {
+    "1":  [["scientific-debugging","understanding-before-coding"],["understanding-before-coding","scientific-debugging"],["scientific-debugging","understanding-before-coding"]],
+    "2":  [["scientific-debugging","understanding-before-coding"],["understanding-before-coding","scientific-debugging"],["scientific-debugging","understanding-before-coding"]],
+    "3":  [["understanding-before-coding","writing-lean-code"],["understanding-before-coding","writing-lean-code"],["understanding-before-coding","writing-lean-code"]],
+    "4":  [["understanding-before-coding","writing-lean-code","verification-before-completion"],["understanding-before-coding","writing-lean-code"],["understanding-before-coding","writing-lean-code"]],
+    "5":  [["scientific-debugging","reasoning-traps"],["scientific-debugging"],["scientific-debugging","reasoning-traps"]],
+    "6":  [["understanding-before-coding","writing-lean-code","verification-before-completion"],["understanding-before-coding","writing-lean-code","verification-before-completion"],["understanding-before-coding","writing-lean-code","verification-before-completion"]],
+    "7":  [["scientific-debugging","reasoning-traps"],["scientific-debugging","reasoning-traps"],["scientific-debugging","reasoning-traps"]],
+    "8":  [["reasoning-traps","understanding-before-coding"],["reasoning-traps","understanding-before-coding"],["reasoning-traps","understanding-before-coding"]],
+    "9":  [["writing-lean-code"],["writing-lean-code"],["writing-lean-code"]],
+    "10": [["scientific-debugging","verification-before-completion"],["scientific-debugging","verification-before-completion"],["verification-before-completion","scientific-debugging"]],
+    "11": [["understanding-before-coding","writing-lean-code"],["understanding-before-coding","writing-lean-code"],["understanding-before-coding","writing-lean-code"]],
+    "12": [["reasoning-traps"],["reasoning-traps"],["reasoning-traps"]],
+    "13": [["verification-before-completion"],["verification-before-completion"],["verification-before-completion"]],
+    "14": [["scientific-debugging"],["scientific-debugging"],["scientific-debugging"]],
+    "15": [["reasoning-traps"],["reasoning-traps"],["reasoning-traps"]],
+    "16": [["understanding-before-coding","verification-before-completion"],["understanding-before-coding","verification-before-completion"],["understanding-before-coding","writing-lean-code","verification-before-completion"]],
+    "17": [["scientific-debugging","reasoning-traps"],["scientific-debugging","reasoning-traps"],["scientific-debugging","reasoning-traps"]],
+    "18": [["understanding-before-coding","writing-lean-code","reasoning-traps"],["understanding-before-coding","writing-lean-code","reasoning-traps"],["understanding-before-coding","writing-lean-code","reasoning-traps"]],
+    "19": [["understanding-before-coding","writing-lean-code","verification-before-completion"],["understanding-before-coding","writing-lean-code","verification-before-completion"],["understanding-before-coding","writing-lean-code","verification-before-completion"]],
+    "20": [["verification-before-completion"],["verification-before-completion"],["verification-before-completion"]],
+    "21": [[],[],[]],
+    "22": [[],[],[]],
+    "23": [[],[],[]],
+    "24": [[],[],[]],
+    "25": [[],[],[]],
+    "26": [["xlsx"],["xlsx"],["xlsx"]],
+    "27": [["pdf"],["pdf"],["pdf"]],
+    "28": [[],[],[]],
+    "29": [[],[],[]],
+    "30": [[],[],[]],
+    "31": [[],[],[]],
+    "32": [[],[],[]]
+  }
+}

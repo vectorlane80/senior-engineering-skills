@@ -19,7 +19,7 @@ Each skill targets one failure cluster, keyed to a phase of development work so 
 **Personal (all projects)** — clone and symlink each skill into `~/.claude/skills/`:
 
 ```bash
-git clone https://github.com/vectorlane80/senior-engineering-skills.git
+git clone https://github.com/vectorlanelabs/senior-engineering-skills.git
 cd senior-engineering-skills
 mkdir -p ~/.claude/skills
 for s in understanding-before-coding scientific-debugging writing-lean-code verification-before-completion reasoning-traps; do
